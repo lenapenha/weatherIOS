@@ -11,7 +11,7 @@ import SwiftUI
 struct helloApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            WeatherView()
         }
     }
 }

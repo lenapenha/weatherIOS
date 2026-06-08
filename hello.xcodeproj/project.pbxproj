@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		775E0DD22FD659180001466C /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 775E0DD12FD659180001466C /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		775E0DA92FD5FE790001466C /* hello.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = hello.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		775E0DD12FD659180001466C /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		775E0DA02FD5FE790001466C = {
 			isa = PBXGroup;
 			children = (
+				775E0DD12FD659180001466C /* .gitignore */,
 				775E0DAB2FD5FE790001466C /* hello */,
 				775E0DAA2FD5FE790001466C /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				775E0DD22FD659180001466C /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
